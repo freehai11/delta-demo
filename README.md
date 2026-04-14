@@ -1,2 +1,2 @@
 # delta-demo
-this is a demo of git and github (the second time)
+this is a demo of git and github (the second time).
